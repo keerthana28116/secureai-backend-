@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+pandas
+openpyxl
+requests
